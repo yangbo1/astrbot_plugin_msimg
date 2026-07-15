@@ -1,0 +1,59 @@
+{
+  "api_key": {
+    "type": "string",
+    "description": "ModelScope API token (在魔搭 https://modelscope.cn/my/myaccesstoken 申请)",
+    "default": ""
+  },
+  "models": {
+    "type": "list",
+    "description": "文生图模型 id 列表, 用 /msimgs <id> 切换",
+    "default": [
+      "Qwen/Qwen-Image",
+      "Tongyi-MAI/Z-Image",
+      "black-forest-labs/FLUX.1-schnell",
+      "stabilityai/stable-diffusion-3.5-large"
+    ]
+  },
+  "current_model": {
+    "type": "string",
+    "description": "当前文生图模型 id (用 /msimgs <id> 切换)",
+    "default": "Qwen/Qwen-Image"
+  },
+  "img2img_models": {
+    "type": "list",
+    "description": "图生图模型 id 列表, 用 /msimges <id> 切换",
+    "default": [
+      "Qwen/Qwen-Image-Edit-2511"
+    ]
+  },
+  "current_img2img_model": {
+    "type": "string",
+    "description": "当前图生图模型 id (用 /msimges <id> 切换)",
+    "default": "Qwen/Qwen-Image-Edit-2511"
+  },
+  "default_size": {
+    "type": "string",
+    "description": "图片尺寸, 例 1024x1024, 512x768, 1024x1792",
+    "default": "1024x1024"
+  },
+  "negative_prompt": {
+    "type": "string",
+    "description": "反向 prompt (留空则不发, 提高图片质量)",
+    "default": ""
+  },
+  "steps": {
+    "type": "int",
+    "description": "采样步数 (越大越慢但质量越高, 20-50)",
+    "default": 30
+  },
+  "guidance": {
+    "type": "float",
+    "description": "引导系数 CFG (一般 7-12)",
+    "default": 7.5
+  },
+  "seed": {
+    "type": "int",
+    "description": "随机种子 (-1 = 随机)",
+    "default": -1
+  }
+}

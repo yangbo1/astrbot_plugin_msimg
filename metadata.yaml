@@ -1,0 +1,5 @@
+name: msimg
+desc: ModelScope 多模态生成插件 (文生图/图生图), 多模型切换, 群聊+私聊都支持
+version: 1.8.4
+author: Mavis
+homepage: https://github.com/yangbo1/astrbot_plugin_msimg
